@@ -1,3 +1,8 @@
+# Contents:
+
+* [Spawn Eggs](https://github.com/MarcGamesons/minecraft-thegamesons-datapack/wiki/Recipes#spawn-eggs)
+* [Other Recipes](https://github.com/MarcGamesons/minecraft-thegamesons-datapack/wiki/Recipes#other-recipes)
+
 # Recipes:
 
 ## Spawn Eggs:

@@ -1,1 +1,2 @@
-Welcome to the minecraft-thegamesons-datapack wiki!
+List of pages:
+* [Recipes](https://github.com/MarcGamesons/minecraft-thegamesons-datapack/wiki/Recipes)

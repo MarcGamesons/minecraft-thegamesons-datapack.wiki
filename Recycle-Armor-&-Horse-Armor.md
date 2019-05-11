@@ -1,3 +1,5 @@
+* [Horse Armor](#recycle-horse-armor)
+
 ### Recycle Armor
 ![Recycle Armor Recipe](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/recipes/items/recycle_helmets.gif)
 ![Recycle Armor Recipe](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/recipes/items/recycle_chestplates.gif)

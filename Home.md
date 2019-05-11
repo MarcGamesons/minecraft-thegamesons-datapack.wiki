@@ -1,5 +1,7 @@
-List of pages:
-**Recipes:**
+# List of pages:
+
+## Recipes:
+
 * [All Recipes](Recipes)
 * [Duplicate Sugar Cane](Duplicate%20Sugar%20Cane)
 * [Duplicate Lily Pad](Duplicate%20Lily%20Pad)

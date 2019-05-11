@@ -1,5 +1,5 @@
 Table of Contents:
-* [Horse Armor](#recycle-armor)
+* [Armor](#recycle-armor)
 * [Horse Armor](#recycle-horse-armor)
 
 ---

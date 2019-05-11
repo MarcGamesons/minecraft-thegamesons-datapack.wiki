@@ -1,3 +1,23 @@
+Table of Contents:
+* [Blaze](#blaze)
+* [Chicken](#chicken)
+* [Cow](#cow)
+* [Creeper](#creeper)
+* [Enderman](#enderman)
+* [Magma Cube](#magma-cube)
+* [Phantom](#phantom)
+* [Pig](#pig)
+* [Rabbit](#rabbit)
+* [Sheep](#sheep)
+* [Skeleton](#skeleton)
+* [Spider](#spider)
+* [Turtle](#turtle)
+* [Wither Skeleton](#wither-skeleton)
+* [Zombie](#zombie)
+* [Villager Zombie](#villager-zombie)
+
+---
+
 ### Blaze
 ![Blaze Spawn Egg Recipe](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/recipes/spawn_eggs/blaze.png)
 ### Chicken

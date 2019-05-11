@@ -3,7 +3,7 @@ Table of Contents:
 * [Duplicate Sugar Cane](Duplicate%20Sugar%20Cane)
 * [Duplicate Lily Pad](Duplicate%20Lily%20Pad)
 * [Dragon Breath](Dragon%20Breath)
-* **[How to intall a Datapack](https://minecraft.gamepedia.com/Tutorials/Installing_a_data_pack)**
+* **[How to install a Datapack](https://minecraft.gamepedia.com/Tutorials/Installing_a_data_pack)**
 * [Mycelium](Mycelium)
 * [Podzol](Podzol)
 * [Recycle Armor & Horse Armor](Recycle%20Armor%20&%20Horse%20Armor)

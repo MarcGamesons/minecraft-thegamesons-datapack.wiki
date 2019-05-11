@@ -1,0 +1,2 @@
+### Rotten Flesh to Leather
+![Rotten Flesh to Leather Recipe](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/recipes/items/rotten_flesh_to_leather.png)

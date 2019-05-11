@@ -1,7 +1,6 @@
 Table of Contents:
 
 * [Installing a data pack](https://minecraft.gamepedia.com/Tutorials/Installing_a_data_pack)
-
 * [All Recipes](Recipes)
 * [Duplicate Sugar Cane](Duplicate%20Sugar%20Cane)
 * [Duplicate Lily Pad](Duplicate%20Lily%20Pad)

@@ -1,7 +1,4 @@
-# List of pages:
-
-## Recipes:
-
+Table of Contents:
 * [All Recipes](Recipes)
 * [Duplicate Sugar Cane](Duplicate%20Sugar%20Cane)
 * [Duplicate Lily Pad](Duplicate%20Lily%20Pad)

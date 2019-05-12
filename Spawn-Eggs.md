@@ -14,7 +14,7 @@ Table of Contents:
 * [Turtle](#turtle)
 * [Wither Skeleton](#wither-skeleton)
 * [Zombie](#zombie)
-* [Villager Zombie](#villager-zombie)
+* [Zombie Villager](#zombie-villager)
 
 ---
 

@@ -1,2 +1,2 @@
-### Lily Pad - [Item Crafting](Item-Crafting-Recipes)
+### Lily Pad - [Go back to the Items Overview](Items%20Overview)
 ![lily_pad.png](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/crafting/items/lily_pad.png)

@@ -1,4 +1,4 @@
-### Armor - [Item Crafting](Item-Crafting-Recipes)
+### Armor - [Go back to Items Overview](Items%20Overview)
 ![helmet.gif](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/crafting/items/helmet.gif)
 ![chestplate.gif](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/crafting/items/chestplate.gif)
 ![leggings.gif](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/crafting/items/leggings.gif)

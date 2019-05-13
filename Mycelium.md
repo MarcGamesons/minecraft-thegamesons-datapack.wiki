@@ -1,2 +1,2 @@
-### Mycelium - [Block Crafting](Block-Crafting-Recipes)
+### Mycelium - [Go back to the Blocks Overview](Blocks%20Overview)
 ![mycelium.png](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/crafting/blocks/mycelium.png)

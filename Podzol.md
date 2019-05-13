@@ -1,2 +1,2 @@
-### Podzol - [Block Crafting](Block-Crafting-Recipes)
+### Podzol - [Go back to the Blocks Overview](Blocks%20Overview)
 ![podzol.png](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/crafting/blocks/podzol.png)

@@ -1,2 +1,2 @@
-### Creeper Spawn Egg - [Item Crafting](Item-Crafting-Recipes)
+### Creeper Spawn Egg - [Go back to Spawn Eggs Overview](Spawn%20Eggs%20Overview)
 ![creeper_spawn_egg.png](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/crafting/items/creeper_spawn_egg.png)

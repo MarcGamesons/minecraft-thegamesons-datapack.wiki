@@ -1,2 +1,2 @@
-### Dragon Breath - [Item Crafting](Item-Crafting-Recipes)
+### Dragon Breath - [Go back to the Items Overview](Items%20Overview)
 ![dragon_breath.png](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/crafting/items/dragon_breath.png)

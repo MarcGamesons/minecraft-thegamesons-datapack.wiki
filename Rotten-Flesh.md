@@ -1,0 +1,2 @@
+### Rotten Flesh - [Item Smelting](Item-Smelting-Recipes)
+![rotten_flesh.png](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/smelting/items/rotten_flesh.png)

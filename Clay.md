@@ -1,0 +1,2 @@
+### Clay Block Crafting - [Block Crafting](Block-Crafting-Recipes)
+![clay.gif](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/crafting/blocks/clay.gif)

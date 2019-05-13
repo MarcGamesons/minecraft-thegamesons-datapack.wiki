@@ -1,0 +1,2 @@
+### Slime Ball - [Item Crafting](Item-Crafting-Recipes)
+![slime_ball.png](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/crafting/items/slime_ball.png)

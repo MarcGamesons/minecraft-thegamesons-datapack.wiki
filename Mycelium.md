@@ -1,2 +1,2 @@
-### Mycelium
-![Mycelium Recipe](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/recipes/blocks/mycelium.png)
+### Mycelium - [Block Crafting](Block-Crafting-Recipes)
+![mycelium.png](https://raw.githubusercontent.com/MarcGamesons/minecraft-thegamesons-datapack/master/wiki/images/crafting/blocks/mycelium.png)
